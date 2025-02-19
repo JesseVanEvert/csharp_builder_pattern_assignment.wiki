@@ -1,1 +1,1 @@
-Welcome to the csharp_builder_pattern_assignment wiki!
+Welcome to the wiki about the builder design pattern!
